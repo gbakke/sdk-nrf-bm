@@ -21,6 +21,11 @@ board:
           cpucluster: cpuapp
           variants:
             - name: mcuboot
+        - name: sqspi
+          cpucluster: cpuapp
+          variants:
+            - name: mcuboot
+
 runners:
   run_once:
     '--recover':
@@ -41,6 +46,8 @@ runners:
               - bm_nrf54l15dk/nrf54l15/cpuapp
               - bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice
               - bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice/mcuboot
+              - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi
+              - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi/mcuboot
     '--erase':
       - runners:
           - nrfjprog
@@ -60,6 +67,8 @@ runners:
               - bm_nrf54l15dk/nrf54l15/cpuapp
               - bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice
               - bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice/mcuboot
+              - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi
+              - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi/mcuboot
     '--reset':
       - runners:
           - nrfjprog
@@ -79,3 +88,5 @@ runners:
               - bm_nrf54l15dk/nrf54l15/cpuapp
               - bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice
               - bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice/mcuboot
+              - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi
+              - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi/mcuboot
