@@ -1,0 +1,15 @@
+sample:
+  name: sQSPI Sample
+common:
+  sysbuild: true
+  build_only: true
+  tags:
+    - ci_build
+tests:
+  sample.sqspi:
+    integration_platforms:
+      - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi
+      - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi/mcuboot
+    platform_allow:
+      - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi
+      - bm_nrf54l15dk/nrf54l15/cpuapp/sqspi/mcuboot
